@@ -51,3 +51,9 @@ Contributions are welcome. Please keep English and Chinese documents aligned.
 欢迎贡献。请保持英文和中文文档同步。
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Roadmap / 路线图
+
+See [ROADMAP.md](ROADMAP.md) for planned draft milestones and open questions.
+
+路线图和待讨论问题见 [ROADMAP.md](ROADMAP.md)。
