@@ -1,0 +1,19 @@
+.DS_Store
+Thumbs.db
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local build or generated output
+dist/
+build/
+out/
+coverage/
+
+# Runtime scratch
+*.log
+tmp/
+temp/
